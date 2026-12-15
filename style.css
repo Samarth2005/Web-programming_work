@@ -1,7 +1,12 @@
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
 }
 
 /* Header */
@@ -10,50 +15,42 @@ header {
     justify-content: space-between;
     align-items: center;
     padding: 20px 40px;
-    background-color: #c81e1e;
+    background-color: #3b1f14;
 }
 
-/* Logo */
 .logo {
-    color: rgb(5, 242, 104);
-    font-size: 24px;
+    color: white;
+    font-size: 26px;
     font-weight: bold;
 }
 
-/* Navigation */
 nav ul {
     display: flex;
     list-style: none;
     gap: 30px;
 }
 
-/* Links */
 nav ul li a {
     text-decoration: none;
-    color: rgb(15, 162, 206);
+    color: white;
     font-size: 18px;
 }
 
-/* Hover effect */
 nav ul li a:hover {
     color: orange;
 }
 
-/* Main heading */
-main {
-    padding: 30px;
-}
-
-/* Hero section */
+/* Hero */
 .hero {
     text-align: center;
     padding: 80px 20px;
-    background-color: #f4f4f4;
+    background-color: #fff3e0;
 }
 
 .hero h1 {
     font-size: 40px;
     margin-bottom: 20px;
+    color: #3b1f14;
 }
 
 .hero p {
@@ -68,20 +65,18 @@ main {
     display: inline-block;
     margin-top: 20px;
     padding: 14px 30px;
-    background-color: #007bff;
+    background-color: #a63c16;
     color: white;
     text-decoration: none;
     border-radius: 6px;
     font-size: 18px;
-    font-weight: bold;
-    transition: 0.3s;
 }
 
 .cta-button:hover {
-    background-color: #0056b3;
+    background-color: #76290e;
 }
 
-/* Content section */
+/* About */
 .content {
     padding: 50px 20px;
     text-align: center;
@@ -90,6 +85,7 @@ main {
 .content h2 {
     font-size: 30px;
     margin-bottom: 20px;
+    color: #3b1f14;
 }
 
 .content p {
